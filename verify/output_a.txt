@@ -1,0 +1,11 @@
+n=5 connected graphs up to isomorphism: 21
+  |fix|=0: max invariant spanning trees 0, attained by 5 graph(s)
+  |fix|=1: max invariant spanning trees 3, attained by 1 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 4), (2, 3)] |Aut|=2
+  |fix|=2: max invariant spanning trees 1, attained by 1 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (2, 3)] |Aut|=6
+  |fix|=3: max invariant spanning trees 2, attained by 1 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3)] |Aut|=2
+n=6 connected graphs up to isomorphism: 112
+  |fix|=0: max invariant spanning trees 10, attained by 1 graph(s), e.g. edges [(0, 1), (0, 3), (0, 4), (0, 5), (1, 2), (1, 4), (1, 5), (2, 3), (2, 5), (3, 4)] |Aut|=2
+  |fix|=1: max invariant spanning trees 1, attained by 6 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5)] |Aut|=120
+  |fix|=2: max invariant spanning trees 5, attained by 3 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 3), (1, 5), (2, 3), (2, 4)] |Aut|=2
+  |fix|=3: max invariant spanning trees 2, attained by 1 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4)] |Aut|=6
+  |fix|=4: max invariant spanning trees 16, attained by 2 graph(s), e.g. edges [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 4), (1, 5), (2, 3)] |Aut|=2

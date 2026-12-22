@@ -1,0 +1,35 @@
+n=5 connected graphs 21, with nontrivial automorphisms 21, violations of Lemma 2: 0
+  |fix|=0: max 0, attained by 5 graph(s), e.g. DFw |Aut|=12
+  |fix|=1: max 3, attained by 1 graph(s), e.g. DU{ |Aut|=2
+  |fix|=2: max 1, attained by 1 graph(s), e.g. DT{ |Aut|=6
+  |fix|=3: max 2, attained by 1 graph(s), e.g. DE{ |Aut|=2
+n=6 connected graphs 112, with nontrivial automorphisms 104, violations of Lemma 2: 0
+  |fix|=0: max 10, attained by 1 graph(s), e.g. EUzo |Aut|=2
+  |fix|=1: max 1, attained by 6 graph(s), e.g. E?Bw |Aut|=120
+  |fix|=2: max 5, attained by 3 graph(s), e.g. EEjw |Aut|=2
+  |fix|=3: max 2, attained by 1 graph(s), e.g. E?zw |Aut|=6
+  |fix|=4: max 16, attained by 2 graph(s), e.g. ECzw |Aut|=2
+n=7 connected graphs 853, with nontrivial automorphisms 709, violations of Lemma 2: 0
+  |fix|=0: max 0, attained by 34 graph(s), e.g. F?BvO |Aut|=12
+  |fix|=1: max 24, attained by 2 graph(s), e.g. FQz^w |Aut|=2
+  |fix|=2: max 2, attained by 6 graph(s), e.g. F?BFw |Aut|=12
+  |fix|=3: max 24, attained by 1 graph(s), e.g. FEnfw |Aut|=2
+  |fix|=4: max 16, attained by 2 graph(s), e.g. F?bvw |Aut|=6
+  |fix|=5: max 120, attained by 2 graph(s), e.g. FCzvw |Aut|=2
+n=8 connected graphs 11117, with nontrivial automorphisms 7565, violations of Lemma 2: 0
+  |fix|=0: max 153, attained by 2 graph(s), e.g. GUzvvw |Aut|=2
+  |fix|=1: max 3, attained by 11 graph(s), e.g. G?AEF{ |Aut|=12
+  |fix|=2: max 51, attained by 7 graph(s), e.g. GEjvV{ |Aut|=2
+  |fix|=3: max 12, attained by 5 graph(s), e.g. G?B@~{ |Aut|=12
+  |fix|=4: max 128, attained by 1 graph(s), e.g. GCqnf{ |Aut|=2
+  |fix|=5: max 120, attained by 2 graph(s), e.g. G?bvv{ |Aut|=6
+  |fix|=6: max 1440, attained by 2 graph(s), e.g. GCzr~{ |Aut|=2
+n=9 connected graphs 261080, with nontrivial automorphisms 129628, violations of Lemma 2: 0
+  |fix|=0: max 0, attained by 605 graph(s), e.g. H???Fre |Aut|=48
+  |fix|=1: max 329, attained by 6 graph(s), e.g. HQzVvn~ |Aut|=2
+  |fix|=2: max 10, attained by 23 graph(s), e.g. H?AAFr~ |Aut|=12
+  |fix|=3: max 273, attained by 2 graph(s), e.g. HEjv^r~ |Aut|=2
+  |fix|=4: max 72, attained by 10 graph(s), e.g. H?B@~z~ |Aut|=12
+  |fix|=5: max 1425, attained by 4 graph(s), e.g. HCu~f^~ |Aut|=2
+  |fix|=6: max 1440, attained by 2 graph(s), e.g. H?bvr~~ |Aut|=6
+  |fix|=7: max 23520, attained by 2 graph(s), e.g. HCfv^z~ |Aut|=2

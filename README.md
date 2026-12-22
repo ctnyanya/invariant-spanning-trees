@@ -71,3 +71,7 @@ python3 check_c.py
 - `check_b.cpp` reads graphs from `geng` (part of [nauty](https://pallini.di.uniroma1.it/); called `nauty-geng` on Debian and Ubuntu), for n = 5 to 9.
 - The two agree for n = 5 and 6. The cases n = 7, 8, 9 were enumerated by `check_b.cpp` only. The maxima 3, 16, 120, 1440, 23520 for n = 5, …, 9 match Table 3 of the paper.
 - `check_c.py` checks the inequalities and the lower bound construction in exact arithmetic.
+
+## License
+
+Released under the [Apache License 2.0](LICENSE).

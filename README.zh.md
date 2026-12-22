@@ -32,3 +32,7 @@ n = 5 的例外在原论文的数据里已经能看到：原文列出的 n = 5 �
 - [`verify/`](verify/)：两个不共用代码的枚举程序和不等式核对，附输出。
 
 编译和运行方法见[英文说明](README.md#checking-it-yourself)。
+
+## 许可证
+
+采用 [Apache License 2.0](LICENSE)。
